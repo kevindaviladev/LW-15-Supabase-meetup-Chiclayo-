@@ -6,6 +6,8 @@ interface SidebarProps {
 
 export default function Sidebar({ isOpen }: SidebarProps) {
   const menuItems = [
+    { icon: '🏠', label: 'Dashboard', href: '/' },
+    { icon: '📝', label: 'Notes', href: '/todos' },
     { icon: '👀', label: 'Login', href: '/auth/login' },
     { icon: '👀', label: 'Register', href: '/auth/register' },
   ];
